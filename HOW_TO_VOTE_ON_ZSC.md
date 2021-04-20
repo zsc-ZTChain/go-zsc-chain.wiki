@@ -2,7 +2,7 @@
 
 #### Vote operation
 
-Vote operation is a transaction which from voter to candidate. The transaction write custom information (ufo:1:event:vote) in data.
+Vote operation is a transaction which from voter to candidate. The transaction write custom information (dpos:1:event:vote) in data.
 
 The sample vote in console is like this
 
@@ -14,7 +14,7 @@ eth.sendTransaction({from:"<voter_account>",to:"<candidate_account>",data:web3.t
 
 #### Devote(cancel vote) operation
 
-Cancel Vote operation is a transaction which from voter to candidate. The transaction write custom information (ufo:1:event:devote) in data.
+Cancel Vote operation is a transaction which from voter to candidate. The transaction write custom information (dpos:1:event:devote) in data.
 
 The sample devote in console is like this
 
